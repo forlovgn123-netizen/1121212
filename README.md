@@ -1,5 +1,9 @@
 # SOLSTICE — REBORN / 元素战灵
 
+[![make.fun competition](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![Competition rank](https://make.fun/badge/best-card-game-20261218-0000/forlovgn123-netizen/1121212/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![Competition reward](https://make.fun/badge/best-card-game-20261218-0000/forlovgn123-netizen/1121212/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
 Original offline procedural elemental card combat. Open `game/index.html` in Chrome.
 No installation, external runtime assets, network service, or game build step.
 The browser interface is Chinese with English secondary labels.
